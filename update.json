@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0.0",
-  "downloadUrl": "https://github.com/Stormxtz-eng/storm-updates/releases/download/v2.0/Project-Storm-2.0.zip",
-  "sha256": "C276C778D2D2482399526206AF45EAABC0A5A797D7FCD2EE4736C62DF8CBB581",
-  "notes": "Project Storm 2.0: Mira fixa com presets, presets de monitor e lista de Hz simplificada. O Frame Gen foi removido."
+  "version": "2.5.0.0",
+  "downloadUrl": "https://github.com/Stormxtz-eng/storm-updates/releases/download/v2.5/Project-Storm-2.5.zip",
+  "sha256": "DA4C3D3EA9F16A9768C951AFF8E59E446D8F1EAC8B4E52267806F4D4AE672FF2",
+  "notes": "Project Storm v2.5."
 }
