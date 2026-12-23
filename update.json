@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0.0",
-  "downloadUrl": "https://github.com/Stormxtz-eng/storm-updates/releases/download/v2.5/Project-Storm-2.5.zip",
-  "sha256": "4EC042245D3778D49B6C8BBD750EC5F065ABED5B9C80A8819C6E47B73F5ECF6B",
-  "notes": "Project Storm v2.5."
+  "version": "2.5.1.0",
+  "downloadUrl": "https://github.com/Stormxtz-eng/storm-updates/releases/download/v2.5.1/Project-Storm-2.5.1.zip",
+  "sha256": "F08CCA5739543BB20B8818C1A730F425A246849110E2B5C45E3E7F42F2B10052",
+  "notes": "Project Storm v2.5.1: novas animacoes e melhorias no painel."
 }
